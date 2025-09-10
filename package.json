@@ -1,0 +1,15 @@
+{
+  "name": "taller1",
+  "version": "1.0.0",
+  "description": "taller de backend",
+  "main": "index.js",
+  "scripts": {
+    "start": "node app.js",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "author": "Carlos Rodriguez Echeverry",
+  "license": "MIT",
+  "dependencies": {
+    "express": "^5.1.0"
+  }
+}
